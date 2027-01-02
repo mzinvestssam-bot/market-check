@@ -1,5 +1,5 @@
 // 금융쌤 시장 체크: 인터넷이 되면 늘 새 화면, 안 되면 마지막으로 본 화면
-const C = 'market-check-v1';
+const C = 'market-check-v2';
 self.addEventListener('install', e => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(
   caches.keys().then(ks => Promise.all(ks.filter(k => k !== C).map(k => caches.delete(k)))).then(() => self.clients.claim())
